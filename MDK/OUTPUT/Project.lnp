@@ -1,0 +1,16 @@
+--cpu Cortex-M0+
+".\output\system_cw32l010.o"
+".\output\startup_cw32l010.o"
+".\output\common.o"
+".\output\main.o"
+".\output\ymodem.o"
+".\output\interrupts_cw32l010.o"
+".\output\cw32l010_flash.o"
+".\output\cw32l010_gpio.o"
+".\output\cw32l010_sysctrl.o"
+".\output\cw32l010_systick.o"
+".\output\cw32l010_uart.o"
+--library_type=microlib --strict --scatter ".\OUTPUT\Project.sct"
+--keep=*Handler --summary_stderr --info summarysizes --map --load_addr_map_info --symbols
+--info sizes --info totals
+--list ".\OUTPUT\Project.map" -o .\OUTPUT\Project.axf

@@ -1,0 +1,13 @@
+.\output\system_cw32l010.o: ..\CMSIS\device\src\system_cw32l010.c
+.\output\system_cw32l010.o: ..\CMSIS\device\inc\system_cw32l010.h
+.\output\system_cw32l010.o: D:\Keil5\Packs\WHXY\CW32L010_DFP\1.0.2\Device\Include\cw32l010.h
+.\output\system_cw32l010.o: D:\Keil5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0plus.h
+.\output\system_cw32l010.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\system_cw32l010.o: D:\Keil5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
+.\output\system_cw32l010.o: D:\Keil5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
+.\output\system_cw32l010.o: D:\Keil5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
+.\output\system_cw32l010.o: ..\CMSIS\device\inc\base_types.h
+.\output\system_cw32l010.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\system_cw32l010.o: D:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+.\output\system_cw32l010.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\system_cw32l010.o: D:\Keil5\ARM\ARMCC\Bin\..\include\assert.h

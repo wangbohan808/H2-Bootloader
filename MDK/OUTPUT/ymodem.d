@@ -1,0 +1,16 @@
+.\output\ymodem.o: ..\USER\src\ymodem.c
+.\output\ymodem.o: ..\USER\inc\ymodem.h
+.\output\ymodem.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\ymodem.o: ..\USER\inc\common.h
+.\output\ymodem.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\ymodem.o: D:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+.\output\ymodem.o: D:\Keil5\Packs\WHXY\CW32L010_DFP\1.0.2\Device\Include\cw32l010.h
+.\output\ymodem.o: D:\Keil5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0plus.h
+.\output\ymodem.o: D:\Keil5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
+.\output\ymodem.o: D:\Keil5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
+.\output\ymodem.o: D:\Keil5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
+.\output\ymodem.o: ..\HAL\inc\cw32l010_flash.h
+.\output\ymodem.o: ..\CMSIS\device\inc\system_cw32l010.h
+.\output\ymodem.o: ..\CMSIS\device\inc\base_types.h
+.\output\ymodem.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\ymodem.o: D:\Keil5\ARM\ARMCC\Bin\..\include\assert.h

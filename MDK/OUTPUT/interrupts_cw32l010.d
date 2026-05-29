@@ -1,0 +1,16 @@
+.\output\interrupts_cw32l010.o: ..\USER\src\interrupts_cw32l010.c
+.\output\interrupts_cw32l010.o: ..\USER\inc\main.h
+.\output\interrupts_cw32l010.o: ..\CMSIS\device\inc\base_types.h
+.\output\interrupts_cw32l010.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdio.h
+.\output\interrupts_cw32l010.o: D:\Keil5\ARM\ARMCC\Bin\..\include\string.h
+.\output\interrupts_cw32l010.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stddef.h
+.\output\interrupts_cw32l010.o: D:\Keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\interrupts_cw32l010.o: D:\Keil5\ARM\ARMCC\Bin\..\include\assert.h
+.\output\interrupts_cw32l010.o: D:\Keil5\Packs\WHXY\CW32L010_DFP\1.0.2\Device\Include\cw32l010.h
+.\output\interrupts_cw32l010.o: D:\Keil5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\core_cm0plus.h
+.\output\interrupts_cw32l010.o: D:\Keil5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_version.h
+.\output\interrupts_cw32l010.o: D:\Keil5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_compiler.h
+.\output\interrupts_cw32l010.o: D:\Keil5\Packs\ARM\CMSIS\5.9.0\CMSIS\Core\Include\cmsis_armcc.h
+.\output\interrupts_cw32l010.o: ..\CMSIS\device\inc\system_cw32l010.h
+.\output\interrupts_cw32l010.o: ..\USER\inc\interrupts_cw32l010.h
+.\output\interrupts_cw32l010.o: ..\HAL\inc\cw32l010_uart.h
